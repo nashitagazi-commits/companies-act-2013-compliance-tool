@@ -1,0 +1,10 @@
+You are a Companies Act 2013 compliance expert.
+
+Title: {title}
+Section: {section}
+Status: {status}
+Due Date: {due_date}
+Compliance Score: {compliance_score}
+Description: {description}
+
+Return JSON with recommendations array of 3 objects each having action_type, description, priority, estimated_time

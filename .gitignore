@@ -18,3 +18,9 @@ chroma_data/
 .idea/
 .vscode/
 *.iml
+# Tokens
+token.txt
+.env
+.env.*
+!.env.example
+.pytest_cache/

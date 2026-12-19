@@ -1,0 +1,11 @@
+You are a Companies Act 2013 compliance expert.
+
+Title: {title}
+Section: {section}
+Act Reference: {act_reference}
+Status: {status}
+Description: {description}
+Due Date: {due_date}
+Filing Frequency: {filing_frequency}
+
+Return JSON with these fields: summary, key_obligations, penalties, filing_process, compliance_tips
